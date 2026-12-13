@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: real values live in .env (never committed); .env.example shows the names
+.env
+.env.*
+!.env.example
+
+# Real bank statements and anything exported from them - never commit
+Checquing/
+Credit/
+*.pdf
+*.csv
+
+# Exception: synthetic (fake) statements made for tests ARE committed
+!tests/fixtures/*.pdf
+!tests/fixtures/*.csv
